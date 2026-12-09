@@ -3,6 +3,11 @@
     {
       "name": "XTYG Anisette v3",
       "address": "https://xtyg-anisette-v3.onrender.com"
+    },
+    {
+      "name": "SideStore (New)",
+      "address": "https://new.ani.sidestore.io",
+      "kind": 2
     }
   ]
 }
