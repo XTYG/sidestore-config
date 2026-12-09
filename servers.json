@@ -8,6 +8,11 @@
       "name": "SideStore (New)",
       "address": "https://new.ani.sidestore.io",
       "kind": 2
+    },
+    {
+      "name": "SideStore (Windows ADI)",
+      "address": "https://win.ani.sidestore.io",
+      "kind": 1
     }
   ]
 }
