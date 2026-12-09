@@ -1,0 +1,9 @@
+{
+  "servers": [
+    {
+      "name": "XTYG Windows ADI",
+      "address": "https://xtyg-anisette-windows.onrender.com",
+      "kind": 1
+    }
+  ]
+}
