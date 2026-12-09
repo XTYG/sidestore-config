@@ -1,0 +1,8 @@
+{
+  "servers": [
+    {
+      "name": "XTYG Anisette v3",
+      "address": "https://xtyg-anisette-v3.onrender.com"
+    }
+  ]
+}
