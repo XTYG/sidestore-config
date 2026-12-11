@@ -1,8 +1,14 @@
 {
   "servers": [
     {
-      "name": "XTYG Anisette v3",
-      "address": "https://xtyg-anisette-v3.onrender.com"
+      "name": "SideStore (New)",
+      "address": "https://new.ani.sidestore.io",
+      "kind": 2
+    },
+    {
+      "name": "SideStore (Windows ADI)",
+      "address": "https://win.ani.sidestore.io",
+      "kind": 1
     }
   ]
 }
